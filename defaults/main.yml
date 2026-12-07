@@ -52,6 +52,7 @@ oauth_provider: 'github' # github, google, keycloak-oidc
 # Github
 oauth_github_org: 'status-im'
 oauth_github_teams: ['devops']
+oauth_github_users: []
 # Google
 oauth_google_domain: 'status.im'
 # Keycloak

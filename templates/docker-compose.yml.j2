@@ -31,6 +31,9 @@ services:
 {% if (oauth_github_teams|length) > 0 %}
       --github-team='{{ oauth_github_teams | join(",") }}'
 {% endif %}
+{% if (oauth_github_users|length) > 0 %}
+      --github-user='{{ oauth_github_users | join(",") }}'
+{% endif %}
 {% elif oauth_provider == "google" %}
       --email-domain='{{ oauth_google_domain | mandatory }}'
 {% elif oauth_provider == "keycloak-oidc" %}
